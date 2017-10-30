@@ -6,7 +6,7 @@ MIP个性化组件为各开发者自己封装的组件，用来实现前后端�
 
 ### 速度&展现相关
 
-#### 1.1 不应该使用 jQuery（SHOULD NOT）Z
+#### 1.1 不应该使用 jQuery（SHOULD NOT）
 MIP是主要用在移动端，应该使用原生JS或Zepto。jQuery代码过于庞大冗余。如有特殊依赖，需在注释中说明。
 ```
 define(function (require) {
@@ -90,10 +90,10 @@ var delegate = util.event.delegate(document,
 ### MIP业务相关
 
 #### 3.1 新增组件建议使用MIP组件平台提交（MAY）
-新增组件，请确认符合 FECS 规范后，在组件平台（http://www.cnblogs.com/mipengine/p/extension_platform.html）提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
+新增组件，请确认符合 FECS 规范后，在[组件平台](http://www.cnblogs.com/mipengine/p/extension_platform.html)提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
 
 #### 3.2 前后端通信，服务器地址必须支持HTTPS（MUST）
-由于MIP页会在百度搜索结果页的https环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求HTTPS，在组件代码中有转换逻辑。
+由于MIP页会在百度搜索结果页的HTTPS环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求HTTPS，在组件代码中有转换逻辑。
 
 ## 升级组件 
 
