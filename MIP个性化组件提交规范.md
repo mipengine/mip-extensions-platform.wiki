@@ -6,13 +6,13 @@ MIP个性化组件为各开发者自己封装的组件，用来实现前后端�
 
 ### 速度&展现相关
 
-#### 1.1 不应该使用 jquery（SHOULD NOT）
-MIP是主要用在移动端，应该使用原生JS或zepto。jquery代码过于庞大冗余。如有特殊依赖，需在注释中说明。
+#### 1.1 不应该使用 jQuery（SHOULD NOT）Z
+MIP是主要用在移动端，应该使用原生JS或Zepto。jQuery代码过于庞大冗余。如有特殊依赖，需在注释中说明。
 ```
 define(function (require) {
 	// 推荐
     var $ = require('zepto'); 
-	// 特殊情况：使用jquery的xx特性，zepto不支持
+	// 特殊情况：使用jQuery的xx特性，Zepto不支持
     var $ = require('jquery'); 
 });
 ```
@@ -37,10 +37,10 @@ customElement.prototype.build = function () {
 
 #### 1.4 不应该提交重复功能组件 (SHOULD NOT)
 1. 应该使用官方组件，官方组件会测试各个常见浏览器兼容性。
-2. 第三方提供的通用服务（广告，统计，评论等其他网站也会用到的功能），不应该自己封装。请到github提交Issue，MIP项目组会联系通用服务提供方开发组件。
+2. 第三方提供的通用服务（广告，统计，评论等其他网站也会用到的功能），不应该自己封装。请到GitHub提交issue，MIP项目组会联系通用服务提供方开发组件。
 
 #### 1.5 异步请求使用建议（MAY）
-异步请求建议使用核心代码提供的fetch 和 fetchJsonp，文档：https://www.mipengine.org/doc/3-widget/6-help/1-introduce.html
+异步请求建议使用核心代码提供的 fetch 和 fetchJsonp，文档：https://www.mipengine.org/doc/3-widget/6-help/1-introduce.html
 
 #### 1.6 建议将非固定属性写入配置（MAY）
 数字如果经常变化，可以作为配置写在组件属性中，在组件内部读取属性并使用。避免未来属性变化还需要升级组件。
@@ -55,8 +55,8 @@ customElement.prototype.firstInviewCallback = function () {
 }
 ```
 
-#### 1.7 css样式，style标签建议和HTML，Javscript分离（MAY）
-为了分离JS，HTML和Css，增强代码的可维护性，请不要在页面内使用内联style；建议在head中含有mip-custom属性的style标签内自定义样式。
+#### 1.7 CSS样式，style标签建议和HTML，JavaScript分离（MAY）
+为了分离JS，HTML和CSS，增强代码的可维护性，请不要在页面内使用内联style；建议在head中含有mip-custom属性的style标签内自定义样式。
 
 #### 1.8  不建议在循环中绑定事件（MAY NOT）
 为了更好的页面性能，不建议循环绑定事件，建议使用官方方法将事件代理到element，文档：https://www.mipengine.org/doc/3-widget/6-help/1-introduce.html
@@ -87,14 +87,13 @@ var delegate = util.event.delegate(document,
 #### 2.3 package.json 描述不全（SHOULD）
 在package.json中的description字段中应该添加详细描述：组件功能，当前版本号，组件维护者联系方式。
 
-
 ### MIP业务相关
 
 #### 3.1 新增组件建议使用MIP组件平台提交（MAY）
-新增组件，请确认符合fecs规范后，在组件平台（http://www.cnblogs.com/mipengine/p/extension_platform.html）提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
+新增组件，请确认符合 FECS 规范后，在组件平台（http://www.cnblogs.com/mipengine/p/extension_platform.html）提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
 
-#### 3.2 前后端通信，服务器地址必须支持https（MUST）
-由于mip页会在百度搜索结果页的https环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求https，在组件代码中有转换逻辑。
+#### 3.2 前后端通信，服务器地址必须支持HTTPS（MUST）
+由于MIP页会在百度搜索结果页的https环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求HTTPS，在组件代码中有转换逻辑。
 
 ## 升级组件 
 
