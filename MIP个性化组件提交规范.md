@@ -76,6 +76,10 @@ var delegate = util.event.delegate(document,
 		clickHandler);
 ```
 
+#### 1.9 不应该使用 `document.write`和`document.writeln`（SHOULD NOT）
+不应该使用严重影响页面性能的操作。
+
+
 ### 代码维护相关
 
 #### 2.1 完整填写readme.md（MUST）
