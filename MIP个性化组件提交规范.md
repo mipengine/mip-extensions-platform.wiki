@@ -79,6 +79,8 @@ var delegate = util.event.delegate(document,
 #### 1.9 不应该使用 `document.write`和`document.writeln`（SHOULD NOT）
 不应该使用严重影响页面性能的操作。
 
+#### 1.10 应该使用框架接口调用`localStorage`、`sessionStorage` （SHOULD）
+使用方式：https://www.mipengine.org/doc/3-widget/6-help/6-storage.html
 
 ### 代码维护相关
 
