@@ -95,7 +95,7 @@ var delegate = util.event.delegate(document,
 
 ### MIP业务相关
 
-#### 3.1 新增组件应该使用MIP组件平台提交（should）
+#### 3.1 新增组件应该使用MIP组件平台提交（SHOULD）
 新增组件，请确认符合 FECS 规范后，在[组件平台](http://www.cnblogs.com/mipengine/p/extension_platform.html)提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
 
 #### 3.2 前后端通信，服务器地址必须支持HTTPS（MUST）
