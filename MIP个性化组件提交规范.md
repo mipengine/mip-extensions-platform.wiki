@@ -82,6 +82,19 @@ var delegate = util.event.delegate(document,
 #### 1.10 应该使用框架接口调用`localStorage`、`sessionStorage` （SHOULD）
 使用方式：https://www.mipengine.org/doc/3-widget/6-help/6-storage.html
 
+#### 1.11 MIP 组件操作分离原则 (SHOULD)
+当前组件 JS 脚本只为当前组件容器服务，不处理组件以外的 dom 和交互。
+```
+customElement.prototype.firstInviewCallback = function () {
+        // 不推荐, 全局选择
+        var lists = document.querySelectorAll('li');
+        
+        // 推荐, 组件内选择
+        var ele = this.element;
+        var lists = ele.querySelectorAll('li');
+}
+```
+
 ### 代码维护相关
 
 #### 2.1 完整填写readme.md（MUST）
