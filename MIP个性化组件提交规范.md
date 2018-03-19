@@ -109,7 +109,7 @@ customElement.prototype.firstInviewCallback = function () {
 ### MIP业务相关
 
 #### 3.1 新增组件应该使用MIP组件平台提交（SHOULD）
-新增组件，请确认符合 FECS 规范后，在[组件平台](http://www.cnblogs.com/mipengine/p/extension_platform.html)提交. 使用文档：http://www.cnblogs.com/mipengine/p/extension_platform.html
+新增个性化组件，请确认符合 FECS 规范后，在[组件平台](http://www.cnblogs.com/mipengine/p/extension_platform.html)提交（[使用文档](http://www.cnblogs.com/mipengine/p/extension_platform.html)）或在 [GitHub/mip-extensions-platform](https://github.com/mipengine/mip-extensions-platform) 提交PR. [GitHub/mip-extensions](https://github.com/mipengine/mip-extensions)仓库仅提交通用的组件。
 
 #### 3.2 前后端通信，服务器地址必须支持HTTPS（MUST）
 由于MIP页会在百度搜索结果页的HTTPS环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求HTTPS，在组件代码中有转换逻辑。
