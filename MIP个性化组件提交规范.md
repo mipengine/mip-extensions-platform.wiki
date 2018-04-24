@@ -100,6 +100,14 @@ customElement.prototype.firstInviewCallback = function () {
 #### 2.1 完整填写readme.md（MUST）
 必须详细填写readme.md文件，说明组件用法、所需属性、注意事项等信息。方便其它开发者直接使用。
 
+```
+// 默认生成，不可直接提交
+mip-xxx-xxx 组件说明
+
+// 优秀的组件说明
+mip-carousel 用来支持 MIP 中图片展示，支持多图轮播。
+```
+
 #### 2.2  命名符合规范（MUST）
 组件命名规则：mip-站点域名-功能，尽量简洁。 如`mip-mipengine-search`。
 
