@@ -104,6 +104,9 @@ customElement.prototype.firstInviewCallback = function () {
 // 默认生成，不可直接提交
 mip-xxx-xxx 组件说明
 
+// 内容太少，未说明清楚
+mip-xxx-xxx
+
 // 优秀的组件说明
 mip-carousel 用来支持 MIP 中图片展示，支持多图轮播。
 ```
