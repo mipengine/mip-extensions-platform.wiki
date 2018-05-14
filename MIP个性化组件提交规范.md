@@ -125,6 +125,9 @@ mip-carousel 用来支持 MIP 中图片展示，支持多图轮播。
 #### 3.2 前后端通信，服务器地址必须支持HTTPS（MUST）
 由于MIP页会在百度搜索结果页的HTTPS环境打开。组件与服务器的数据请求，必须支持`https://`。但`<mip-img>` 的src不强制要求HTTPS，在组件代码中有转换逻辑。
 
+#### 3.3 MIP页面使用JS跳转，跳转操作必须使用window.top.location.href=""（MUST）
+由于MIP页会在百度搜索结果页以iframe内嵌形式打开，跳转链接需要使用`window.top.location.href`来修改iframe外层URL。
+
 ## 升级组件 
 
 #### 4.1 旧组件不符合以上规则处理办法（MUST）
