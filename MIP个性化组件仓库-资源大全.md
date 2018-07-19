@@ -1,3 +1,3 @@
 - [组件开发步骤](https://github.com/mipengine/mip-extensions/blob/master/docs/README.md)
 - [组件开发注意事项，审核标准](https://github.com/mipengine/mip-extensions-platform/wiki/MIP%E4%B8%AA%E6%80%A7%E5%8C%96%E7%BB%84%E4%BB%B6%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83)
-- [组件提交，组件审核平台使用方法](https://github.com/mipengine/mip-extensions-platform/wiki/MIP%E4%B8%AA%E6%80%A7%E5%8C%96%E7%BB%84%E4%BB%B6%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83)
+- [组件提交，组件审核平台使用方法](https://www.cnblogs.com/mipengine/p/extension_platform.html)
